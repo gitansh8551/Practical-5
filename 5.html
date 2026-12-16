@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Box Model</title>
+  <style>
+    body {
+      font-family: Arial;
+      background-color: #f0f9ff;
+    }
+    h1 {
+      text-align: center;
+      color: #0369a1;
+    }
+    .box {
+      background-color: white;
+      border: 4px solid #0ea5e9;   /* border */
+      border-radius: 10px;
+      padding: 20px;               /* inside space */
+      margin: 30px auto;           /* outside space */
+      width: 60%;                  /* percentage */
+    }
+    .a { font-size: 20px; }        /* pixels */
+    .b { font-size: 1.5em; }       /* em */
+    .c { font-size: 1.5rem; }      /* rem */
+  </style>
+</head>
+<body>
+
+  <h1>CSS Box Model</h1>
+
+  <div class="box">
+    <p>This box has content, padding, border and margin.</p>
+    <p class="a">Text in pixels (20px)</p>
+    <p class="b">Text in em (1.5em)</p>
+    <p class="c">Text in rem (1.5rem)</p>
+  </div>
+
+</body>
+</html>
